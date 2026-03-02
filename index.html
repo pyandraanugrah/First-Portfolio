@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio | Nama Anda</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-dot"></span>
+      <span class="logo-text">Porto<strong>folio</strong></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Beranda</a></li>
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#skills">Keahlian</a></li>
+      <li><a href="#contact">Kontak</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fa-solid fa-sun" id="themeIcon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" class="mobile-link">Beranda</a></li>
+      <li><a href="#about" class="mobile-link">Tentang</a></li>
+      <li><a href="#skills" class="mobile-link">Keahlian</a></li>
+      <li><a href="#contact" class="mobile-link">Kontak</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb orb1"></div>
+    <div class="hero-orb orb2"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting reveal">Halo, saya 👋</p>
+        <h1 class="hero-name reveal delay-1">Muhammad Pancayandra<span class="highlight">Anugrah</span></h1>
+        <p class="hero-role reveal delay-2">
+          <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+        </p>
+        <p class="hero-desc reveal delay-3">
+          Seorang beginner programmer yang bersemangat menciptakan pengalaman digital yang bermakna dan inovatif.
+        </p>
+        <div class="hero-cta reveal delay-4">
+          <a href="#contact" class="btn btn-primary">Hubungi Saya</a>
+          <a href="#about" class="btn btn-outline">Lebih Lanjut</a>
+        </div>
+      </div>
+      <div class="hero-image reveal delay-2">
+        <div class="image-frame">
+          <img src="foto.jpg" alt="Muhammad Pancayandra" id="profileImg" />
+        </div>
+        <div class="floating-badge badge1">
+          <i class="fa-solid fa-star"></i> This is me, btw *-*
+        </div>
+        <div class="floating-badge badge2">
+          <i class="fa-solid fa-code"></i> Passionate in Web Programming
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-label reveal">Tentang Saya</div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h2 class="section-title">Siapa <span class="highlight">Saya?</span></h2>
+          <p>
+            Saya adalah <strong>Muhammad Pancayandra Anugrah</strong>, seorang mahasiswa teknik informatika universitas maritim raja ali haji. Saya memiliki minat yang besar dalam dunia pemrograman, terutama dalam pengembangan web. Saya selalu terbuka dalam kritik dan saran, karena itu yang membuat saya berkembang. 
+          </p>
+          <p>
+            Passion saya terletak pada bidang pengmbangan web, di mana saya senang mempelajari tentang teknologi terbaru dan menerapkannya dalam proyek-proyek saya. Hope me can be a great backend dev in the future.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-target="10">0</span><span>+</span>
+              <p>Proyek Selesai</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="1">0</span><span>+</span>
+              <p>Tahun Pengalaman</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="0">0</span><span>+</span>
+              <p>Klien Puas</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-card reveal delay-1">
+          <div class="info-card">
+            <div class="info-row">
+              <i class="fa-solid fa-user"></i>
+              <div>
+                <span class="label">Nama</span>
+                <span class="value">Pancayandra</span>
+              </div>
+            </div>
+            <div class="info-row">
+              <i class="fa-solid fa-cake-candles"></i>
+              <div>
+                <span class="label">Tanggal Lahir</span>
+                <span class="value">05 Mei 2005</span>
+              </div>
+            </div>
+            <div class="info-row">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <span class="label">Lokasi</span>
+                <span class="value">Indonesia, Tanjungpinang</span>
+              </div>
+            </div>
+            <div class="info-row">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <span class="label">Email</span>
+                <span class="value"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="dbbeb6bab2b79bbab5bfbaf5b8b4b6">purepawpaw@gmail.com</a></span>
+              </div>
+            </div>
+            <div class="info-row">
+              <i class="fa-solid fa-briefcase"></i>
+              <div>
+                <span class="label">Status</span>
+                <span class="value status-open">Open To Work</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-label reveal">Kemampuan</div>
+      <h2 class="section-title text-center reveal">Keahlian <span class="highlight">Saya</span></h2>
+      <p class="section-sub reveal">Teknologi dan alat yang saya kuasai dalam pekerjaan sehari-hari.</p>
+
+      <div class="skills-grid">
+        <!-- Skill Cards -->
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+          <h3>HTML5</h3>
+          <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+          <span class="skill-percent">90%</span>
+        </div>
+        <div class="skill-card reveal delay-1">
+          <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+          <h3>CSS3</h3>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          <span class="skill-percent">90%</span>
+        </div>
+        <div class="skill-card reveal delay-2">
+          <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+          <h3>JavaScript</h3>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <span class="skill-percent">70%</span>
+        </div>
+        <div class="skill-card reveal delay-1">
+          <div class="skill-icon"><i class="fa-solid fa-c"></i></div>
+          <h3>C++</h3>
+          <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          <span class="skill-percent">60%</span>
+        </div>
+        <div class="skill-card reveal delay-2">
+          <div class="skill-icon"><i class="fa-solid fa-copyright"></i></div>
+          <h3>C</h3>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          <span class="skill-percent">40%</span>
+        </div>
+        <div class="skill-card reveal delay-3">
+          <div class="skill-icon"><i class="fa-brands fa-figma"></i></div>
+          <h3>Figma</h3>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          <span class="skill-percent">80%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL / CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-label reveal">Kontak</div>
+      <h2 class="section-title text-center reveal">Temukan <span class="highlight">Saya</span></h2>
+      <p class="section-sub reveal">Jangan ragu untuk menghubungi saya melalui media sosial atau email.</p>
+
+      <div class="social-grid">
+        <a href="#" class="social-card reveal" target="_blank" rel="noopener">
+          <div class="social-icon ig"><i class="fa-brands fa-instagram"></i></div>
+          <div class="social-info">
+            <h3>Instagram</h3>
+            <p>@pancayandra</p>
+          </div>
+          <i class="fa-solid fa-arrow-right social-arrow"></i>
+        </a>
+        <a href="#" class="social-card reveal delay-1" target="_blank" rel="noopener">
+          <div class="social-icon gh"><i class="fa-brands fa-github"></i></div>
+          <div class="social-info">
+            <h3>GitHub</h3>
+            <p>github.com/pyandraanugrah</p>
+          </div>
+          <i class="fa-solid fa-arrow-right social-arrow"></i>
+        </a>
+        <a href="#" class="social-card reveal delay-2" target="_blank" rel="noopener">
+          <div class="social-icon li"><i class="fa-brands fa-linkedin"></i></div>
+          <div class="social-info">
+            <h3>LinkedIn</h3>
+            <p><linkedin class="com">
+            <in>
+            <zz></zz></p>
+          </div>
+          <i class="fa-solid fa-arrow-right social-arrow"></i>
+        </a>
+        <a href="#" class="social-card reveal delay-1" target="_blank" rel="noopener">
+          <div class="social-icon tw"><i class="fa-brands fa-x-twitter"></i></div>
+          <div class="social-info">
+            <h3>Twitter / X</h3>
+            <p><zz></zz></p>
+          </div>
+          <i class="fa-solid fa-arrow-right social-arrow"></i>
+        </a>
+        <a href="/cdn-cgi/l/email-protection#dfbab2beb6b39fbeb1bbbef1bcb0b2" class="social-card reveal delay-2">
+          <div class="social-icon em"><i class="fa-solid fa-envelope"></i></div>
+          <div class="social-info">
+            <h3>Email</h3>
+            <p><span class="__cf_email__" data-cfemail="791c141810153918171d18571a1614">purepawpaw@gmail.com</span></p>
+          </div>
+          <i class="fa-solid fa-arrow-right social-arrow"></i>
+        </a>
+        <a href="https://wa.me/628000000000" class="social-card reveal delay-3" target="_blank" rel="noopener">
+          <div class="social-icon wa"><i class="fa-brands fa-whatsapp"></i></div>
+          <div class="social-info">
+            <h3>WhatsApp</h3>
+            <p>+62 851 4815 4417</p>
+          </div>
+          <i class="fa-solid fa-arrow-right social-arrow"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 <strong>Muhammad Pancayandra</strong>. Dibuat dengan Ngasal <i ></i> dan Ga niat, karena ini percobaan </p>
+  </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
